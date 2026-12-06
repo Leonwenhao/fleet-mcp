@@ -1,0 +1,31 @@
+{
+  "name": "my-fleet",
+  "cards_dir": "cards",
+  "ask_sections": {
+    "me": "Open asks"
+  },
+  "projects": {
+    "web-app": {
+      "title": "Web app",
+      "repo_dir": "~/code/web-app"
+    },
+    "mobile": {
+      "title": "Mobile app",
+      "repo_dir": "~/code/mobile"
+    }
+  },
+  "principals": {
+    "owner": {
+      "projects": [
+        "web-app",
+        "mobile"
+      ]
+    }
+  },
+  "limits": {
+    "max_doc_bytes": 200000,
+    "max_snapshot_bytes": 3000000,
+    "stale_after_minutes": 45,
+    "upload_heartbeat_minutes": 20
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-06T12:00:00Z",
+  "host": "test-machine",
+  "projects": [
+    {
+      "id": "web-app",
+      "title": "Web app",
+      "card_present": true,
+      "card_valid": true,
+      "status": "on_track",
+      "as_of": "2026-12-06T11:30:00Z",
+      "updated_by": "Claude Code",
+      "lint_errors": [],
+      "git": {
+        "branch": "main",
+        "last_commit_at": "2026-12-06T11:50:00Z",
+        "last_commit_subject": "Ship OAuth revocation",
+        "dirty_count": 2
+      }
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile app",
+      "card_present": true,
+      "card_valid": true,
+      "status": "at_risk",
+      "as_of": "2026-12-06T10:00:00Z",
+      "updated_by": "Codex",
+      "lint_errors": [],
+      "git": null
+    }
+  ],
+  "docs": [
+    {
+      "id": "web-app/STATE",
+      "project": "web-app",
+      "kind": "state",
+      "title": "Web app",
+      "as_of": "2026-12-06T11:30:00Z",
+      "path": "cards/web-app/STATE.md",
+      "url": null,
+      "text": "---\nproject: web-app\ntitle: Web app\nstatus: on_track\nas_of: 2026-12-06T11:30:00Z\nupdated_by: Claude Code\n---\n\n## Goal\nShip v1 launch.\n\n## Status\n- Launch plan drafted.\n- Auth tests green.\n- Internal note hidden from overview.\n\n## Open asks\n- Approve launch date\n  - target Friday\n\n## Next\n1. Deploy staging\n2. Run smoke test\n\n## Key links\n- `web-app/docs/launch-notes`\n"
+    },
+    {
+      "id": "web-app/docs/launch-notes",
+      "project": "web-app",
+      "kind": "doc",
+      "title": "Launch demo notes",
+      "as_of": "2026-12-06T11:00:00Z",
+      "path": "cards/web-app/docs/launch-notes.md",
+      "url": "https://github.com/example/cards/blob/main/web-app/docs/launch-notes.md",
+      "text": "# Launch demo notes\n\nDemo walkthrough for launch day.\n"
+    },
+    {
+      "id": "mobile/STATE",
+      "project": "mobile",
+      "kind": "state",
+      "title": "Mobile app",
+      "as_of": "2026-12-06T10:00:00Z",
+      "path": "cards/mobile/STATE.md",
+      "url": null,
+      "text": "---\nproject: mobile\ntitle: Mobile app\nstatus: at_risk\nas_of: 2026-12-06T10:00:00Z\nupdated_by: Codex\n---\n\n## Goal\nRestricted canary project.\n\n## Status\n- Restricted canary item.\n\n## Open asks\n- Secret mobile decision\n\n## Next\n1. Fix crash\n\n## Key links\n- None\n"
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-06T11:30:00Z",
+      "doc_id": "web-app/STATE",
+      "project": "web-app",
+      "summary": "Updated web-app/STATE"
+    },
+    {
+      "at": "2026-12-06T10:00:00Z",
+      "doc_id": "mobile/STATE",
+      "project": "mobile",
+      "summary": "Restricted canary update"
+    }
+  ]
+}

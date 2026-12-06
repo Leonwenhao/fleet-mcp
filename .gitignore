@@ -1,0 +1,16 @@
+# Personal config and secrets (never commit)
+fleet.json
+secrets/
+cards/
+sync/state/
+server/wrangler.jsonc
+server/.dev.vars
+*.secret
+
+# Build and runtime artifacts
+node_modules/
+.wrangler/
+__pycache__/
+*.pyc
+.DS_Store
+PLAN.md
